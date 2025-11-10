@@ -1,0 +1,47 @@
+/* 重置默认 margin */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* 让 .app 占满整个视口，并居中内容 */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* 水平居中 */
+  justify-content: center; /* 垂直居中 */
+  min-height: 100vh;       /* 至少占满一屏高度 */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo {
+  font-size: 48px;
+  color: #2564f7;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  display: flex;
+}
+
+.search-input {
+  width: 500px;
+  height: 40px;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px 0 0 10px;
+  font-size: 16px;
+}
+
+.search-button {
+  height: 42px;
+  width: 100px;
+  background: #2564f7;
+  color: white;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
