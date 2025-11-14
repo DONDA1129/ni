@@ -1,17 +1,15 @@
-/* 重置默认 margin */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: #fff;
 }
 
-/* 让 .app 占满整个视口，并居中内容 */
 .app {
   display: flex;
   flex-direction: column;
-  align-items: center;     /* 水平居中 */
-  justify-content: center; /* 垂直居中 */
-  min-height: 100vh;       /* 至少占满一屏高度 */
+  align-items: center;    
+  justify-content: center; 
+  min-height: 100vh;       
   width: 100%;
   box-sizing: border-box;
 }
